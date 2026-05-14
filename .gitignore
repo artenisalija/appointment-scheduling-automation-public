@@ -1,0 +1,7 @@
+id_ed25519
+*.pem
+*.key
+.env
+.env.*
+node_modules/
+.DS_Store
